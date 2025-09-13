@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>first class</title>
+    <meta name="viewport" content="width-device-width,initial-scale=0.1">
+    <meta name="description" content="Photo-Gallery using Grid">
+    <meta name="keywords" content="HTML,CSS,WEB DEVELOPMENT">
+    <meta name="author" content="Anushka D">
+
+<style>
+    .container{
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        grid-template-rows: 1fr 1fr;
+        gap: 5px;
+        padding: 100px;
+        border: 10px solid black;
+        
+    }
+
+    img{
+        max-width: 100%;
+        object-fit: cover;
+        border: 2px solid black;
+    }
+
+</style>
+
+<body>
+    <div class="container">
+        <img src="image1.jpg" height="300px" width="300px">
+        <img src="image2.jpg" height="300px" width="300px">
+        <img src="image3.jpg" height="300px" width="200px">
+        <img src="image4.jpg" height="200px" width="300px">
+        <img src="image5.jpg" height="200px" width="300px">
+        <img src="images6.jpg" height="200px" width="200px">
+
+
+    </div>
+</body>
+
